@@ -5,5 +5,3 @@
 * The framework design approach is made scalable, i.e. framework is designed with
 * scalable data handling class which can be tuned to either Global/partioned/hybrid selection function.
 * Algorithmic part is also made scalable, i.e. the functions in algorithmic part are very much made disassociated enabling the replacing of any core functionality with other.
-
-# SLOT SHIFTING ALGORITHM ITSELF
