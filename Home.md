@@ -25,8 +25,20 @@
 ______So Basic record of interval looks like:______
 SNIPPET 1: Basic Overview of interval
 
+```
+    struct interval {
+        int id; /// unique ID for the interval`
+        int start; /// start of interval`
+        int end; ///end of interval`
+         int sc; /// spare capacity of interval`
+         list *jobs; /// list of jobs that belong to this interval`
+         list *nxt; /// reference to next interval / NULL`
+    };
 
+PS: This is a basic structure independent of platform, real implementation is much more elaborate.`
 
+```
 
-***
+SNIPPET2: OFFLINE_PHASE: Overview of Function Create interval
+
 
